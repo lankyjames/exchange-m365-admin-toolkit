@@ -1,0 +1,25 @@
+# Output and logs produced by the scripts
+*.log
+/output/
+/logs/
+*-results.csv
+*-report.csv
+
+# Test output
+testResults.xml
+coverage.xml
+TestResults/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Never commit credentials or local settings
+*.pfx
+*.cer
+*.key
+.env
+*.local.psd1

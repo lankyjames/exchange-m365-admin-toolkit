@@ -1,0 +1,3 @@
+Name,PrimarySmtpAddress,Alias,Description,ManagedBy,Members
+Sales Team,sales-team@contoso.com,sales-team,All sales staff,,alex.example@contoso.com;sam.sample@contoso.com
+Support Escalations,support-escalations@contoso.com,,Escalation list,jordan.sample@contoso.com,alex.example@contoso.com jordan.sample@contoso.com

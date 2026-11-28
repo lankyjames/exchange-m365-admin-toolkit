@@ -1,0 +1,3 @@
+UserPrincipalName,GivenName,Surname,DisplayName,UsageLocation,Groups,PrimarySmtpAddress,EmailAlias,ForwardingSmtpAddress
+alex.example@contoso.com,Alex,Example,,US,Sales Team,,alex.example@fabrikam.com,
+sam.sample@contoso.com,Sam,Sample,Sam Sample (Contractor),GB,,,,sam.sample@example.net
